@@ -1,0 +1,10 @@
+name = "account-magic-box-sync"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+# 部署前请执行 `npx wrangler d1 create account-magic-box-db`
+# 然后将下方 database_id 替换为你创建后得到的真实 ID
+[[d1_databases]]
+binding = "DB"
+database_name = "account-magic-box-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"

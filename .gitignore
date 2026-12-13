@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.exe
+
+# Local user data & secrets (NEVER commit)
+data/
+*.db
+*.sqlite
+*.sqlite3
+cloud_config.json
+.env
+.dev.vars
+
+# Node / Cloudflare Wrangler
+cloudflare/node_modules/
+cloudflare/.wrangler/
+npm-debug.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
